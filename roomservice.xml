@@ -14,8 +14,11 @@
   <project path="device/lge/joan-common" name="android_device_lge_joan-common" remote="t25" revision="lineage-22.2" />
 
   <!-- hardware supports -->
-  <project path="hardware/lge" name="android_hardware_lge" remote="LOS" revision="lineage-22.2" />
+  <project path="hardware/lge" name="android_hardware_lge" remote="t25" revision="lineage-22.2" />
   <project path="hardware/sony/timekeep" name="android_hardware_sony_timekeep" remote="LOS" revision="lineage-22.2" />
+
+  <remove-project path="hardware/qcom-caf/msm8998/audio"/>
+  <project path="hardware/qcom-caf/msm8998/audio" name="android_hardware_qcom_audio" groups="qcom,legacy-qcom" remote="t25" revision="lineage-22.2-caf-msm8998" />
 
   <!-- kernel tree -->
   <project path="kernel/lge/msm8998" name="android_kernel_lge_msm8998" remote="t25" revision="msg" />
